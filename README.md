@@ -19,10 +19,8 @@ The project demonstrates a standard text-classification workflow:
 ```text
 sms-spam-detection/
 ├── SMS_spam_detection.ipynb
-├── sms_spam_detection.py
 ├── sms_spam_detection_dataset.csv
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
